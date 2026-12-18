@@ -2,19 +2,19 @@
 
 [![MCP Protocol](https://img.shields.io/badge/MCP-2025--03--26%20%7C%202024--11--05-blue)](https://modelcontextprotocol.io)
 [![mcptry](https://mcptry.com/badge/app.deepk/deepk-mcp)](https://mcptry.com/servers/app.deepk/deepk-mcp)
-[![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20%7C%20Stdio%20Bridge-0ea5e9)](https://deepk.app/en/mcp-server/)
-[![Read-Only](https://img.shields.io/badge/Access-100%25%20Read--Only-10b981)](https://deepk.app/en/mcp-server/)
+[![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20%7C%20Stdio%20Bridge-0ea5e9)](https://deepk.app/mcp-server/)
+[![Read-Only](https://img.shields.io/badge/Access-100%25%20Read--Only-10b981)](https://deepk.app/mcp-server/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate.svg)](./LICENSE)
 
-Official documentation, client configurations, and zero-dependency `stdio` bridge for the **[DeepK](https://deepk.app/en/) Model Context Protocol (MCP) Server** (`https://deepk.app/mcp`).
+Official documentation, client configurations, and zero-dependency `stdio` bridge for the **[DeepK](https://deepk.app/) Model Context Protocol (MCP) Server** (`https://deepk.app/mcp`).
 
 Connect **Claude Desktop**, **Cursor**, **Codex**, **Antigravity**, or your own AI trading agents directly to DeepK's **strictly causal Al Brooks Price Action × Smart Money Concepts (SMC)** market-structure engine across **8 exchanges** and **14,000+ crypto, US stock, and gold/silver instruments** — with zero screenshots, zero fragile scraping, and zero order-execution permissions.
 
 > **Other Languages (Official Docs):**
-> [English](https://deepk.app/en/mcp-server/) · [简体中文](https://deepk.app/mcp-server/) · [繁體中文](https://deepk.app/zh-tw/mcp-server/) · [日本語](https://deepk.app/ja/mcp-server/) · [한국어](https://deepk.app/ko/mcp-server/)
+> [English](https://deepk.app/mcp-server/) · [简体中文](https://deepk.app/zh-cn/mcp-server/) · [繁體中文](https://deepk.app/zh-tw/mcp-server/) · [日本語](https://deepk.app/ja/mcp-server/) · [한국어](https://deepk.app/ko/mcp-server/)
 >
 > **Related DeepK Resources:**
-> [PA × SMC Knowledge Base](https://deepk.app/en/learn/) · [Interactive 32-Diagram Guide](https://deepk.app/en/guide.html) · [Free 1R Position Calculator](https://deepk.app/en/tools/position-size-calculator/) · [Free Causal Bar Replay](https://deepk.app/en/bar-replay/)
+> [PA × SMC Knowledge Base](https://deepk.app/learn/) · [Interactive 32-Diagram Guide](https://deepk.app/guide.html) · [Free 1R Position Calculator](https://deepk.app/tools/position-size-calculator/) · [Free Causal Bar Replay](https://deepk.app/bar-replay/)
 
 ---
 
@@ -29,7 +29,7 @@ Connect **Claude Desktop**, **Cursor**, **Codex**, **Antigravity**, or your own 
 
 ## Prerequisites
 
-1. A **DeepK Max** account ([pricing & plans](https://deepk.app/en/#pricing)).
+1. A **DeepK Max** account ([pricing & plans](https://deepk.app/#pricing)).
 2. A personal MCP Bearer API key (`dk_live_...`), generated inside the [DeepK Terminal](https://deepk.app/chart.html) under **Settings → MCP Keys**.
 
 ---
@@ -165,13 +165,13 @@ Runs the built-in Node.js test suite (`test/bridge.test.js`) against a local moc
 
 ## Links
 
-- **DeepK Homepage:** [https://deepk.app/en/](https://deepk.app/en/)
-- **MCP Server Docs:** [EN](https://deepk.app/en/mcp-server/) · [zh-CN](https://deepk.app/mcp-server/) · [zh-TW](https://deepk.app/zh-tw/mcp-server/) · [JA](https://deepk.app/ja/mcp-server/) · [KO](https://deepk.app/ko/mcp-server/)
-- **PA × SMC Knowledge Base:** [https://deepk.app/en/learn/](https://deepk.app/en/learn/)
-- **Interactive PA × SMC Guide:** [https://deepk.app/en/guide.html](https://deepk.app/en/guide.html)
-- **Free 1R Position Size Calculator:** [https://deepk.app/en/tools/position-size-calculator/](https://deepk.app/en/tools/position-size-calculator/)
-- **Free Causal Bar Replay:** [https://deepk.app/en/bar-replay/](https://deepk.app/en/bar-replay/)
-- **DeepK vs TradingView Indicators:** [https://deepk.app/en/vs-tradingview-indicators/](https://deepk.app/en/vs-tradingview-indicators/)
+- **DeepK Homepage:** [https://deepk.app/](https://deepk.app/)
+- **MCP Server Docs:** [EN](https://deepk.app/mcp-server/) · [zh-CN](https://deepk.app/zh-cn/mcp-server/) · [zh-TW](https://deepk.app/zh-tw/mcp-server/) · [JA](https://deepk.app/ja/mcp-server/) · [KO](https://deepk.app/ko/mcp-server/)
+- **PA × SMC Knowledge Base:** [https://deepk.app/learn/](https://deepk.app/learn/)
+- **Interactive PA × SMC Guide:** [https://deepk.app/guide.html](https://deepk.app/guide.html)
+- **Free 1R Position Size Calculator:** [https://deepk.app/tools/position-size-calculator/](https://deepk.app/tools/position-size-calculator/)
+- **Free Causal Bar Replay:** [https://deepk.app/bar-replay/](https://deepk.app/bar-replay/)
+- **DeepK vs TradingView Indicators:** [https://deepk.app/vs-tradingview-indicators/](https://deepk.app/vs-tradingview-indicators/)
 - **Glama MCP Directory:** [https://glama.ai/mcp/servers/deepkapp/deepk-mcp](https://glama.ai/mcp/servers/deepkapp/deepk-mcp)
 - **LLM Documentation:** [`llms.txt`](https://deepk.app/llms.txt) · [`llms-full.txt`](https://deepk.app/llms-full.txt)
 - **Support:** hi@deepk.app

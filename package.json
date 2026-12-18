@@ -1,11 +1,11 @@
 {
   "name": "deepk-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Official DeepK MCP documentation, remote Streamable HTTP configs, and zero-dependency stdio bridge for strictly causal Brooks PA x SMC market structure.",
   "type": "module",
   "license": "MIT",
   "author": "DeepK <hi@deepk.app>",
-  "homepage": "https://deepk.app/en/mcp-server/",
+  "homepage": "https://deepk.app/mcp-server/",
   "repository": {
     "type": "git",
     "url": "https://github.com/deepkapp/deepk-mcp.git"

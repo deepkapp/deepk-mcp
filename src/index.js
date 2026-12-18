@@ -15,7 +15,7 @@ import { realpathSync } from "node:fs";
 import { createInterface } from "node:readline";
 import { pathToFileURL } from "node:url";
 
-export const VERSION = "1.0.0";
+export const VERSION = "1.0.2";
 export const DEFAULT_MCP_URL = "https://deepk.app/mcp";
 export const DEFAULT_TIMEOUT_MS = 30_000;
 
@@ -202,7 +202,7 @@ function printHelp() {
     `  DEEPK_API_KEY     Required. DeepK Max Bearer API key (dk_live_...)\n` +
     `  DEEPK_MCP_URL     Optional. Default: ${DEFAULT_MCP_URL}\n` +
     `  DEEPK_TIMEOUT_MS  Optional. Default: ${DEFAULT_TIMEOUT_MS}\n\n` +
-    `Docs: https://deepk.app/en/mcp-server/\n`
+    `Docs: https://deepk.app/mcp-server/\n`
   );
 }
 
