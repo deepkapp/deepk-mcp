@@ -35,6 +35,8 @@
     "src/",
     "examples/",
     "server.json",
+    "glama.json",
+    "smithery.yaml",
     "README.md",
     "LICENSE"
   ],

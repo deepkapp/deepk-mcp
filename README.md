@@ -11,6 +11,9 @@ Connect **Claude Desktop**, **Cursor**, **Codex**, **Antigravity**, or your own 
 
 > **Other Languages (Official Docs):**
 > [English](https://deepk.app/en/mcp-server/) · [简体中文](https://deepk.app/mcp-server/) · [繁體中文](https://deepk.app/zh-tw/mcp-server/) · [日本語](https://deepk.app/ja/mcp-server/) · [한국어](https://deepk.app/ko/mcp-server/)
+>
+> **Related DeepK Resources:**
+> [PA × SMC Knowledge Base](https://deepk.app/en/learn/) · [Interactive 32-Diagram Guide](https://deepk.app/en/guide.html) · [Free 1R Position Calculator](https://deepk.app/en/tools/position-size-calculator/) · [Free Causal Bar Replay](https://deepk.app/en/bar-replay/)
 
 ---
 
@@ -115,7 +118,7 @@ Point your MCP client to `src/index.js` with `DEEPK_API_KEY`:
 | `get_market_context` | `exchange`, `market`, `symbol` | `tfs` (up to 5), `tf`, `detail`, `include_bars`, `include_events`, `include_levels`, `include_live_signals`, `lang`, `tz` | Causal PA + SMC market cycle, internal sub-cycle, EMA20/ATR/PDH/PDL/PDC baseline, 3-tier HTF board, recent OHLCV bars, structural events (BOS/CHoCH, sweeps, breakouts, MTR, climax), and live signal summaries. |
 | `get_signals` | `exchange`, `market`, `symbol`, `tf` | `status`, `min_grade`, `source`, `activity` (`all`/`inplay`/`both`), `limit`, `detail`, `include_ladder`, `ladder_mode`, `include_rules`, `include_raw_path`, `lang`, `tz` | Live and recent PA & SMC trade tickets with trigger, stop, T1/T2, risk %, Step-Trail state, R-axis Wall/Magnet/Support price ladder, `sr_summary`, structural score, orthogonal tags, and optional Crypto `5m/15m` `inplay` (`RVOL_day20`) metadata. |
 | `get_key_levels` | `exchange`, `market`, `symbol`, `tf` | `detail`, `include_raw_zones`, `max_zones`, `lang`, `tz` | Multi-TF key price ladder around current price: EMA20, ATR, PDH/PDL/PDC, HTF EMA20, merged Wall/Magnet/Support clusters, nearest active HTF zones (`fresh` + ATR distance), and optional raw OB/FVG/liquidity zones. |
-| `get_signal_stats` | `exchange`, `market`, `symbol`, `tf` | `days`, `source`, `grade`, `mode` (`conservative`/`step_trail`/`both`), `activity` (`all`/`inplay`/`both`), `include_equity_curve`, `lang` | Empirical closed-bar win rates (`T1+`, `T2`, `T3+`), expectancy (`EV` in `R`), Profit Factor, max drawdown, grade/setup breakdown, and `RVOL_day20` activity split. |
+| `get_signal_stats` | `exchange`, `market`, `symbol`, `tf` | `days`, `source`, `grade`, `mode` (`conservative`/`step_trail`/`both`), `activity` (`all`/`inplay`/`both`), `include_equity_curve`, `lang` | Empirical closed-bar win rates (`T1+`, `T2`, `T3+`, `T5+`), uncapped **Max Reachable R ladder** (`median_win_peak_r`, `best_peak_r` up to `≥10R`), expectancy (`EV` in `R`, 5R cap in `step_trail`), Profit Factor, max drawdown, grade/setup breakdown, and `RVOL_day20` activity split. |
 | `scan_watchlist_radar` | *(none)* | `watchlist_id`, `only_live_signals`, `detail`, `lang`, `tz` | Cross-symbol live cycle & active signal scanner across your authenticated DeepK watchlists. |
 | `get_market_events` | *(none)* | `symbol`, `hours_ahead`, `lang` | Upcoming high-impact macro & crypto calendar events (CPI, FOMC, NFP, PCE, unlocks) and recent market-moving news. |
 

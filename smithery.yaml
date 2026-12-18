@@ -1,0 +1,17 @@
+# Smithery configuration: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: http
+  url: https://deepk.app/mcp
+
+configSchema:
+  type: object
+  required:
+    - apiKey
+  properties:
+    apiKey:
+      type: string
+      title: "DeepK MCP API Key"
+      description: "DeepK Max Bearer API key (dk_live_...) generated at https://deepk.app/chart.html under Settings -> MCP Keys."
+
+exampleConfig:
+  apiKey: "dk_live_your_api_key_here"
