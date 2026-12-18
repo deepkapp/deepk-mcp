@@ -1,0 +1,4 @@
+# Add to ~/.codex/config.toml
+[mcp_servers.deepk]
+url = "https://deepk.app/mcp"
+http_headers = { Authorization = "Bearer dk_live_YOUR_API_KEY" }

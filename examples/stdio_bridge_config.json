@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "deepk": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/deepk-mcp/src/index.js"],
+      "env": {
+        "DEEPK_API_KEY": "dk_live_YOUR_API_KEY"
+      }
+    }
+  }
+}

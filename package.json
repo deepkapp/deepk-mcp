@@ -1,0 +1,45 @@
+{
+  "name": "deepk-mcp",
+  "version": "1.0.0",
+  "description": "Official DeepK MCP documentation, remote Streamable HTTP configs, and zero-dependency stdio bridge for strictly causal Brooks PA x SMC market structure.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DeepK <hi@deepk.app>",
+  "homepage": "https://deepk.app/en/mcp-server/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepkapp/deepk-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepkapp/deepk-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "deepk",
+    "price-action",
+    "al-brooks",
+    "smc",
+    "smart-money-concepts",
+    "trading",
+    "crypto",
+    "market-structure"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "deepk-mcp": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "examples/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/bridge.test.js"
+  }
+}

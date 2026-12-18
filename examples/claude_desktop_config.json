@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "deepk": {
+      "type": "streamable-http",
+      "url": "https://deepk.app/mcp",
+      "headers": {
+        "Authorization": "Bearer dk_live_YOUR_API_KEY"
+      }
+    }
+  }
+}
