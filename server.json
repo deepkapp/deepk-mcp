@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.deepkapp/deepk-mcp",
+  "name": "app.deepk/deepk-mcp",
   "title": "DeepK Market Structure MCP",
-  "description": "Strictly causal multi-asset Al Brooks Price Action x Smart Money Concepts (SMC) market structure, live signals, key levels, expectancy stats, and macro events across 8 exchanges (100% read-only).",
+  "description": "Causal Brooks PA & SMC market structure, signals, levels & stats across 8 exchanges (read-only).",
   "version": "1.0.0",
   "websiteUrl": "https://deepk.app/en/mcp-server/",
   "repository": {
