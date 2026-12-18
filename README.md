@@ -166,11 +166,18 @@ Runs the built-in Node.js test suite (`test/bridge.test.js`) against a local moc
 
 - **DeepK Homepage:** [https://deepk.app/en/](https://deepk.app/en/)
 - **MCP Server Docs:** [EN](https://deepk.app/en/mcp-server/) · [zh-CN](https://deepk.app/mcp-server/) · [zh-TW](https://deepk.app/zh-tw/mcp-server/) · [JA](https://deepk.app/ja/mcp-server/) · [KO](https://deepk.app/ko/mcp-server/)
+- **PA × SMC Knowledge Base:** [https://deepk.app/en/learn/](https://deepk.app/en/learn/)
 - **Interactive PA × SMC Guide:** [https://deepk.app/en/guide.html](https://deepk.app/en/guide.html)
+- **Free 1R Position Size Calculator:** [https://deepk.app/en/tools/position-size-calculator/](https://deepk.app/en/tools/position-size-calculator/)
 - **Free Causal Bar Replay:** [https://deepk.app/en/bar-replay/](https://deepk.app/en/bar-replay/)
 - **DeepK vs TradingView Indicators:** [https://deepk.app/en/vs-tradingview-indicators/](https://deepk.app/en/vs-tradingview-indicators/)
+- **Glama MCP Directory:** [https://glama.ai/mcp/servers/deepkapp/deepk-mcp](https://glama.ai/mcp/servers/deepkapp/deepk-mcp)
 - **LLM Documentation:** [`llms.txt`](https://deepk.app/llms.txt) · [`llms-full.txt`](https://deepk.app/llms-full.txt)
 - **Support:** hi@deepk.app
+
+<a href="https://glama.ai/mcp/servers/deepkapp/deepk-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/deepkapp/deepk-mcp/badge" alt="DeepK MCP Server" />
+</a>
 
 ---
 
