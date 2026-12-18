@@ -3,8 +3,25 @@
   "name": "app.deepk/deepk-mcp",
   "title": "DeepK Market Structure MCP",
   "description": "Causal Brooks PA & SMC market structure, signals, levels & stats across 8 exchanges (read-only).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://deepk.app/en/mcp-server/",
+  "icons": [
+    {
+      "src": "https://deepk.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://deepk.app/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://deepk.app/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/deepkapp/deepk-mcp",
     "source": "github"

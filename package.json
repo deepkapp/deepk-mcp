@@ -1,6 +1,6 @@
 {
   "name": "deepk-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official DeepK MCP documentation, remote Streamable HTTP configs, and zero-dependency stdio bridge for strictly causal Brooks PA x SMC market structure.",
   "type": "module",
   "license": "MIT",

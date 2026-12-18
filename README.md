@@ -1,6 +1,7 @@
 # DeepK MCP Server
 
 [![MCP Protocol](https://img.shields.io/badge/MCP-2025--03--26%20%7C%202024--11--05-blue)](https://modelcontextprotocol.io)
+[![mcptry](https://mcptry.com/badge/app.deepk/deepk-mcp)](https://mcptry.com/servers/app.deepk/deepk-mcp)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20%7C%20Stdio%20Bridge-0ea5e9)](https://deepk.app/en/mcp-server/)
 [![Read-Only](https://img.shields.io/badge/Access-100%25%20Read--Only-10b981)](https://deepk.app/en/mcp-server/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate.svg)](./LICENSE)
